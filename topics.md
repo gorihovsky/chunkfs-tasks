@@ -26,7 +26,7 @@
 | 11 | MUCH | 2014 | Y. Won, K. Lim, J.-H. Min, "MUCH: Multithreaded content-based file chunking", IEEE Transactions on Computers, 2014 (DOI 10.1109/tc.2014.2322600) | crossref |
 | 12 | Dynamic Prime Chunking | 2021 | M. Ellappan et al., "Dynamic prime chunking algorithm for data deduplication in cloud storage", KSII Transactions on Internet & Information Systems, vol. 15, no. 4, 2021 | disputed (обзор [26] критикует методику оценки — throughput не изолирован от SHA-1; метод при этом валиден) |
 | 13 | HcrboCDC (Historical Chunk Reuse + Boundary Stability Optimization) | 2025 | K. Meng, M. Li, H. Zhou, L. Cao, "Efficient Incremental Backup Chunking Algorithm Based on Historical Chunk Reuse and Boundary Stability Optimization", 2025 IEEE 31st ICPADS (DOI 10.1109/icpads67057.2025.11323127) | crossref |
-| 14 | VectorCDC (SIMD/vector-instruction CDC) | 2025 | S. Udayashankar et al., "VectorCDC: Accelerating data deduplication with vector instructions", USENIX FAST, 2025 | crossref (страницы уточняются, нач. с p. 513) |
+| 14 | VectorCDC (SIMD/vector-instruction CDC) | 2025 | S. Udayashankar et al., "VectorCDC: Accelerating data deduplication with vector instructions", USENIX FAST, 2025 | crossref (страницы уточняются; известное начало: p. 513) |
 | 15 | SALM (Skip-Ahead Local-Maximum Chunking) | 2026/2027 | L.-C. Chen, X.-Y. Chen, C.-C. Ho, C.-L. Yeh, D.-W. Chang, Y.-M. Chang, "Compute-Efficient Content-Defined Chunking for Deduplication on a Real Processing-in-Memory System", IEEE Transactions on Computers, vol. 76, no. 1, pp. 166–179 (DOI 10.1109/tc.2026.3742983) | crossref — early access: принята в 2026, печатная версия — выпуск Jan 2027; алгоритм реализуем на CPU без PIM-железа |
 
 ## Чанковые схемы дедупликации

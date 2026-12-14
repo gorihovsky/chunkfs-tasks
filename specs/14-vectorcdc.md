@@ -1,6 +1,6 @@
 # VectorCDC (SIMD CDC)
 
-**Источник:** S. Udayashankar et al., "VectorCDC: Accelerating data deduplication with vector instructions", USENIX FAST, 2025.
+**Источник:** S. Udayashankar et al., "VectorCDC: Accelerating data deduplication with vector instructions", USENIX FAST, 2025 (страницы уточняются; известное начало: p. 513).
 
 **Материалы:**
 - Первоисточник (см. выше).
