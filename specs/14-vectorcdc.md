@@ -1,0 +1,13 @@
+# VectorCDC (SIMD CDC)
+
+**Источник:** S. Udayashankar et al., "VectorCDC: Accelerating data deduplication with vector instructions", USENIX FAST, 2025.
+
+**Материалы:**
+- Первоисточник (см. выше).
+- Смежное: SeqCDC (Middleware 2024, DOI 10.1145/3652892.3700766) — та же группа (Waterloo).
+
+**Встроить алгоритм:** SIMD-чанкер в `src/chunkers/vectorcdc.rs`: векторная проверка маски по окну (AVX2/SSE через `std::simd` или интринсики); обязательный скалярный fallback + тест эквивалентности границ SIMD vs скаляр (100 %).
+
+**Выполнить улучшение:** criterion-бенч SIMD vs скаляр vs FastCDC; метрика speedup, затраты на выравнивание/хвосты (unaligned tail).
+
+**Дизайн эксперимента:** (1) датасеты — random / repetitive / incremental / реальные (большие файлы); (2) базлайны — скалярный Gear, FastCDC (v2020); (3) метрики — throughput, speedup, avg/SD, dedup ratio; (4) флаг компиляции при отсутствии AVX2 (fallback-путь); (5) CSV-отчёт + вывод.
