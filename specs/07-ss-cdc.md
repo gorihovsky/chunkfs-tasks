@@ -1,5 +1,7 @@
 # SS-CDC (two-stage parallel CDC)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage C · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/10 (boundary diff); нужны baseline'ы Stage A (Gear/Rabin); атомарная задача 13 (parallel wrapper) — опционально.
+
 **Источник:** F. Ni, X. Lin, S. Jiang, "SS-CDC: A two-stage parallel content-defined chunking for deduplicating backup storage", Proceedings of the 12th ACM International Conference on Systems and Storage (SYSTOR), 2019, pp. 86–96 (DOI 10.1145/3319647.3325834).
 
 **Материалы:**

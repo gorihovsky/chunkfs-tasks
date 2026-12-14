@@ -1,5 +1,7 @@
 # CLI-флаг `--chunker`
 
+**Приоритет:** P0 (blocking) · **Этап:** Stage A · **Зависит от:** issue 01
+
 **Задание:** выбор чанкера из CLI через флаг `--chunker <name>`, имя валидируется через `ChunkerRegistry` (см. issue 01).
 
 **DoD:**

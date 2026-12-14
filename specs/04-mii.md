@@ -1,5 +1,7 @@
 # MII (Minimal Incremental Interval)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage B · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/12 (инкрементальный сценарий).
+
 **Источник:** C. Zhang, D. Qi, Z. Cai, W. Huang, X. Wang, W. Li, J. Guo, "MII: A novel content defined chunking algorithm for finding incremental data in data synchronization", IEEE Access, vol. 7, pp. 86932–86945, 2019 (DOI 10.1109/access.2019.2926195).
 
 **Материалы:**

@@ -1,5 +1,7 @@
 # HcrboCDC (Historical Chunk Reuse + Boundary Stability Optimization)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage C · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/12 (инкрементальный сценарий); **обязательное предусловие — атомарная задача 16 (reuse-index helper), Stage C начинается с неё.**
+
 **Источник:** K. Meng, M. Li, H. Zhou, L. Cao, "Efficient Incremental Backup Chunking Algorithm Based on Historical Chunk Reuse and Boundary Stability Optimization", 2025 IEEE 31st International Conference on Parallel and Distributed Systems (ICPADS) (DOI 10.1109/icpads67057.2025.11323127).
 
 **Материалы:**

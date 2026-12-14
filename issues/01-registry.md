@@ -1,5 +1,7 @@
 # Реестр чанкеров по имени (ChunkerRegistry)
 
+**Приоритет:** P0 (blocking) · **Этап:** Stage A · **Зависит от:** —
+
 **Задание:** централлизованный реестр доступных чанкеров: `ChunkerRegistry::get("gear") -> Box<dyn Chunker>`, ошибка `UnknownChunker` на неизвестное имя, список имён `ChunkerRegistry::list()`.
 
 **DoD:**

@@ -1,5 +1,7 @@
 # QuickCDC
 
+**Приоритет:** P2 (optional) · **Этап:** — · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09; нужен baseline Stage A (FastCDC/Gear).
+
 **Источник:** Z. Xu, W. Zhang, "QuickCDC: A quick content defined chunking algorithm based on jumping and dynamically adjusting mask bits", 2021 IEEE ISPA/BDCloud/SocialCom/SustainCom (DOI 10.1109/ispa-bdcloud-socialcom-sustaincom52081.2021.00049).
 
 **Материалы:**

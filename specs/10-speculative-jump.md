@@ -1,5 +1,7 @@
 # Speculative Jump CDC
 
+**Приоритет:** P2 (optional) · **Этап:** — · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/10 (boundary diff); нужен baseline Stage A (Gear/Rabin).
+
 **Источник:** X. Jin, H. Liu, C. Ye, X. Liao, H. Jin, Y. Zhang, "Accelerating content-defined chunking for data deduplication based on speculative jump", IEEE Transactions on Parallel and Distributed Systems, 2023 (DOI 10.1109/tpds.2023.3290770).
 
 **Материалы:**

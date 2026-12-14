@@ -1,5 +1,7 @@
 # Bimodal CDC
 
+**Приоритет:** P2 (optional) · **Этап:** — · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/12 (версифицированный набор).
+
 **Источник:** E. Kruus, C. Ungureanu, C. Dubnicki, "Bimodal content defined chunking for backup streams", FAST, 2010.
 
 **Материалы:**

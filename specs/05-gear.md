@@ -1,5 +1,7 @@
 # Gear
 
+**Приоритет:** P1 (critical) · **Этап:** Stage A · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09; атомарная задача 1 (полный Gear-чанкер) — это и есть основа спеки, SIMD-вариант (задача 2) — опционально.
+
 **Источник:** W. Xia, H. Jiang, D. Feng, L. Tian, M. Fu, Y. Zhou, "Ddelta: A deduplication-inspired fast delta compression approach", Performance Evaluation, vol. 79, pp. 258–272, 2014 — Gear (маскированный rolling-хеш на таблице `gear[]`) представлен в этой статье.
 
 **Материалы:**

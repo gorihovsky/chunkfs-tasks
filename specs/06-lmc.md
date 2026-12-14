@@ -1,5 +1,7 @@
 # LMC (Local Maximum Chunking)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage A · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09.
+
 **Источник:** N. Bjørner, A. Blass, Y. Gurevich, "Content-dependent chunking for differential compression, the local maximum approach", Journal of Computer and System Sciences, vol. 76, no. 3-4, pp. 154–203, 2010 (DOI 10.1016/j.jcss.2009.06.004).
 
 **Материалы:**

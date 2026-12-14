@@ -1,5 +1,7 @@
 # RAM (Rapid Asymmetric Extremum)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage A · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09; атомарная задача 5 (edge-case тесты RAM) — опционально.
+
 **Источник:** R. N. Widodo, H. Lim, M. Atiquzzaman, "A new content-defined chunking algorithm for data deduplication in cloud storage", Future Generation Computer Systems, vol. 71, pp. 145–156, 2017 (DOI 10.1016/j.future.2017.02.013).
 
 **Материалы:**

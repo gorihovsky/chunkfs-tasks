@@ -1,5 +1,7 @@
 # MUCH (Multithreaded Content-Based File Chunking)
 
+**Приоритет:** P2 (optional) · **Этап:** — · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/10; нужен baseline Stage A.
+
 **Источник:** Y. Won, K. Lim, J.-H. Min, "MUCH: Multithreaded content-based file chunking", IEEE Transactions on Computers, 2014 (DOI 10.1109/tc.2014.2322600).
 
 **Материалы:**

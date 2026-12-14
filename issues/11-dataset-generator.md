@@ -1,5 +1,7 @@
 # Dataset generator: random / repetitive / incremental
 
+**Приоритет:** P1 (critical) · **Этап:** Stage B · **Зависит от:** —
+
 **Задание:** генератор трёх типов датасетов с фиксированным seed: random (максимальная энтропия), repetitive (повторяющиеся паттерны), incremental (реальные файлы + локальные правки).
 
 **DoD:**

@@ -1,5 +1,7 @@
 # PCI (Parity Check of Interval)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage B · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09.
+
 **Источник:** C. Zhang, D. Qi, W. Li, J. Guo, "Function of content defined chunking algorithms in incremental synchronization", IEEE Access, vol. 8, pp. 5316–5330, 2020 (DOI 10.1109/access.2019.2963625).
 
 **Материалы:**

@@ -1,5 +1,7 @@
 # VectorCDC (SIMD CDC)
 
+**Приоритет:** P1 (critical) · **Этап:** Stage C · **Зависимости:** issues P0; для «Дизайна эксперимента» — issues 11/09/10; **обязательное предусловие — атомарная задача 18 (скалярный baseline + тест эквивалентности), Stage C начинается с неё.**
+
 **Источник:** S. Udayashankar et al., "VectorCDC: Accelerating data deduplication with vector instructions", USENIX FAST, 2025 (страницы уточняются; известное начало: p. 513).
 
 **Материалы:**

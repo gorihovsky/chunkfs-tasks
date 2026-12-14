@@ -1,5 +1,7 @@
 # Модуль метрик: mean/min/max/variance/IQR
 
+**Приоритет:** P1 (critical) · **Этап:** Stage B · **Зависит от:** issue 11
+
 **Задание:** отдельный модуль метрик распределения размеров чанков: mean, min, max, variance/SD, CoV, IQR, квантили p5/p50/p95.
 
 **DoD:**
